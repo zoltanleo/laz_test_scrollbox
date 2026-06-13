@@ -1,0 +1,61 @@
+object Form1: TForm1
+  Left = 429
+  Height = 307
+  Top = 250
+  Width = 466
+  Caption = 'Form1'
+  ClientHeight = 307
+  ClientWidth = 466
+  DesignTimePPI = 120
+  LCLVersion = '4.99.0.0'
+  OnCreate = FormCreate
+  object ScrollBox1: TScrollBox
+    AnchorSideLeft.Control = Owner
+    AnchorSideTop.Control = Owner
+    AnchorSideRight.Control = Owner
+    AnchorSideRight.Side = asrBottom
+    AnchorSideBottom.Control = Owner
+    AnchorSideBottom.Side = asrBottom
+    Left = 20
+    Height = 267
+    Top = 20
+    Width = 426
+    HorzScrollBar.Page = 101
+    VertScrollBar.Page = 199
+    Anchors = [akTop, akLeft, akRight, akBottom]
+    BorderSpacing.Around = 20
+    ClientHeight = 265
+    ClientWidth = 407
+    TabOrder = 0
+    object Panel1: TPanel
+      AnchorSideLeft.Control = ScrollBox1
+      AnchorSideTop.Control = ScrollBox1
+      AnchorSideRight.Control = ScrollBox1
+      AnchorSideRight.Side = asrBottom
+      AnchorSideBottom.Control = ScrollBox1
+      AnchorSideBottom.Side = asrBottom
+      Left = 50
+      Height = 165
+      Top = 50
+      Width = 307
+      Anchors = [akTop, akLeft, akRight, akBottom]
+      BorderSpacing.Around = 50
+      Caption = 'Panel1'
+      ClientHeight = 165
+      ClientWidth = 307
+      TabOrder = 0
+      object Button1: TButton
+        AnchorSideLeft.Control = Panel1
+        AnchorSideLeft.Side = asrCenter
+        AnchorSideTop.Control = Panel1
+        AnchorSideTop.Side = asrCenter
+        Left = 106
+        Height = 31
+        Top = 67
+        Width = 94
+        Caption = 'Button1'
+        TabOrder = 0
+      end
+    end
+  end
+end
